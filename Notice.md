@@ -1,0 +1,1 @@
+Project have been moved to http://code.taobao.org/p/taokeeper/src/
