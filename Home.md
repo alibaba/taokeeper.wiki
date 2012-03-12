@@ -1,1 +1,1 @@
-Project move to [http://code.taobao.org/p/taokeeper/wiki/index/](http://code.taobao.org/p/taokeeper/wiki/index/)
+See more in [http://rdc.taobao.com/team/jm/archives/1450](http://rdc.taobao.com/team/jm/archives/1450)
