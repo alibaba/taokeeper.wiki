@@ -29,3 +29,5 @@ taokeeper需要通过nc获取网络信息。可以通过netcat.sourceforge.net �
 `tcp        0      0 0.0.0.0:1234            0.0.0.0:*               LISTEN      27947/nc `
 
 如果netstat能看上如上信息，恭喜你，nc安装成功！
+
+感谢[jiangyunpeng](https://github.com/jiangyunpeng)对文档的整理。
